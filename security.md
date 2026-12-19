@@ -16,4 +16,4 @@ Contact: caleb.pro@pm.me
 
 Preferred-Languages: en, de, fr
 
-Policy: https://www.hatecrimesmap.org/about
+Policy: https://hatecrimesmap.netlify.app/about

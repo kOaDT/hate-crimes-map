@@ -1,4 +1,4 @@
 Contact: mailto:caleb.pro@pm.me
 Preferred-Languages: en, de, fr
-Canonical: https://www.hatecrimesmap.org/security.txt
-Policy: https://www.hatecrimesmap.org/about
+Canonical: https://hatecrimesmap.netlify.app/security.txt
+Policy: https://hatecrimesmap.netlify.app/about

@@ -15,7 +15,7 @@ The Hate Crimes Map is entirely open source, and contributions are welcome!
 
 We look forward to your contributions!
 
-👉 [Hate Crimes Map](https://hatecrimesmap.org)
+👉 [Hate Crimes Map](https://hatecrimesmap.netlify.app)
 
 ## Contributing Guidelines
 
